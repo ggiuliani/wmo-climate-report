@@ -1,0 +1,46 @@
+---
+title: "Report archive"
+listing:
+  contents: reports/*/index.qmd
+  sort: "date desc"
+  type: table
+  fields: [date, title, subtitle, categories]
+  categories: true
+  filter-ui: true
+  sort-ui: true
+page-layout: full
+title-block-banner: true
+execute:
+  echo: false
+---
+
+Every edition is generated automatically from the
+[WMO State of the Climate Hub](https://climatedata.wmo.unepgrid.ch) data services,
+reviewed by the team, and kept here unchanged. Each report can be downloaded as **PDF** or
+**Word** from its page.
+
+## Yearly archives
+
+```{python}
+#| output: asis
+import pathlib, yaml
+cfg = yaml.safe_load(pathlib.Path("_quarto.yml").read_text(encoding="utf-8"))
+repo = cfg["website"]["repo-url"].rstrip("/")
+years = sorted({p.name[:4] for p in pathlib.Path("reports").iterdir() if p.is_dir()}, reverse=True)
+for y in years:
+    print(f'[<i class="bi bi-file-earmark-zip"></i> Download archive {y}]'
+          f'({repo}/releases/download/archive-{y}/climate-reports-{y}.zip)'
+          '{.btn .btn-outline-primary .btn-sm} ')
+print(f'\n\n[<i class="bi bi-archive"></i> Create a yearly archive]'
+      f'({repo}/actions/workflows/archive-year.yml){{.btn .btn-primary .btn-sm}}')
+```
+
+::: {.callout-tip collapse="true"}
+## How the "Create a yearly archive" button works
+It opens the *Create yearly archive* workflow on GitHub (maintainers only). Click
+**Run workflow**, enter the year and confirm: all editions of that year are rendered in HTML,
+PDF and Word and packaged, with their data snapshots and checksums, into
+`climate-reports-<year>.zip`, published as the release `archive-<year>`. The download button
+above works once the archive exists. An archive of the previous year is also created
+automatically every 15 January.
+:::

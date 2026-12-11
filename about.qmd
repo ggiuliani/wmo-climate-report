@@ -1,0 +1,21 @@
+---
+title: "About these reports"
+---
+
+## How a report is produced
+
+1. **Fetch** — on the 1st of each month a GitHub Action downloads the indicators listed in
+   `config/report.yml` from the Hub's chart service (`graphs.wmo.unepgrid.ch/api/charts`)
+   and saves a dated snapshot in `data/<edition>/`.
+2. **Draft** — a new edition `reports/<edition>/index.qmd` is created from the template and
+   proposed as a *pull request*.
+3. **Edit & review** — authors write the narrative (sections marked *EDITOR*) directly on
+   GitHub or in a browser editor; a reviewer approves the pull request.
+4. **Publish & archive** — merging publishes the HTML site and attaches the PDF and the data
+   snapshot to a GitHub release tagged with the edition.
+
+## Sources
+
+Indicators: WMO State of the Climate Hub (climatedata.wmo.unepgrid.ch), implemented by
+UNEP/GRID-Geneva. Maps: MapX project `MX-HLV-NCE-TIW-OFT-AC0`.
+Original datasets and their citations are listed on each indicator page of the Hub.

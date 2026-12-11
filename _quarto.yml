@@ -1,0 +1,35 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - index.qmd
+    - about.qmd
+    - reports/*/index.qmd
+
+# Past editions are never re-executed: their computed results are stored in
+# _freeze/ (committed to git), so archived reports stay exactly as published.
+execute:
+  freeze: auto
+
+website:
+  title: "Climate Indicator Reports"
+  site-url: "https://YOUR-ORG.github.io/YOUR-REPO"
+  repo-url: "https://github.com/YOUR-ORG/YOUR-REPO"
+  repo-actions: [edit, source, issue]   # "Edit this page" link → GitHub editor
+  page-navigation: true
+  search: true
+  navbar:
+    left:
+      - href: index.qmd
+        text: Archive
+      - href: about.qmd
+        text: About
+    right:
+      - icon: github
+        href: "https://github.com/YOUR-ORG/YOUR-REPO"
+
+format:
+  html:
+    theme: cosmo
+    toc: true
+    lang: en
