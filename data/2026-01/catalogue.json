@@ -1,0 +1,815 @@
+{
+ "charts": [
+  {
+   "slug": "co2",
+   "title": "Carbon dioxide",
+   "description": "Annual atmospheric concentration of carbon dioxide from WDCGG.",
+   "category": [
+    "Greenhouse gases"
+   ],
+   "unit": "ppm",
+   "frequency": "annual",
+   "tags": [
+    "greenhouse-gases",
+    "carbon-dioxide",
+    "co2",
+    "concentration"
+   ],
+   "source": "WDCGG",
+   "credits": {
+    "designer": "WMO",
+    "implementer": "UNEP/GRID-Geneva"
+   },
+   "chart_type": "line",
+   "data_url": "https://wmo.unepgrid.s3.unige.ch/rest/climate_indicators/greenhouse_gases.1.zip"
+  },
+  {
+   "slug": "ch4",
+   "title": "Methane",
+   "description": "Annual atmospheric concentration of methane from WDCGG.",
+   "category": [
+    "Greenhouse gases"
+   ],
+   "unit": "ppb",
+   "frequency": "annual",
+   "tags": [
+    "greenhouse-gases",
+    "methane",
+    "ch4",
+    "concentration"
+   ],
+   "source": "WDCGG",
+   "credits": {
+    "designer": "WMO",
+    "implementer": "UNEP/GRID-Geneva"
+   },
+   "chart_type": "line-with-uncertainty",
+   "data_url": "https://wmo.unepgrid.s3.unige.ch/rest/climate_indicators/greenhouse_gases.2.zip"
+  },
+  {
+   "slug": "n2o",
+   "title": "Nitrous oxide",
+   "description": "Annual atmospheric concentration of nitrous oxide from WDCGG.",
+   "category": [
+    "Greenhouse gases"
+   ],
+   "unit": "ppb",
+   "frequency": "annual",
+   "tags": [
+    "greenhouse-gases",
+    "nitrous-oxide",
+    "n2o",
+    "concentration"
+   ],
+   "source": "WDCGG",
+   "credits": {
+    "designer": "WMO",
+    "implementer": "UNEP/GRID-Geneva"
+   },
+   "chart_type": "line",
+   "data_url": "https://wmo.unepgrid.s3.unige.ch/rest/climate_indicators/greenhouse_gases.3.zip"
+  },
+  {
+   "slug": "co2-growth-rate",
+   "title": "Carbon dioxide growth rate",
+   "description": "Annual growth rate of atmospheric carbon dioxide concentration from WDCGG.",
+   "category": [
+    "Greenhouse gases"
+   ],
+   "unit": "ppm yr⁻¹",
+   "frequency": "annual",
+   "tags": [
+    "greenhouse-gases",
+    "carbon-dioxide",
+    "co2",
+    "growth-rate"
+   ],
+   "source": "WDCGG",
+   "credits": {
+    "designer": "WMO",
+    "implementer": "UNEP/GRID-Geneva"
+   },
+   "chart_type": "line",
+   "data_url": "https://wmo.unepgrid.s3.unige.ch/rest/climate_indicators/greenhouse_gases.4.zip"
+  },
+  {
+   "slug": "ch4-growth-rate",
+   "title": "Methane growth rate",
+   "description": "Annual growth rate of atmospheric methane concentration from WDCGG.",
+   "category": [
+    "Greenhouse gases"
+   ],
+   "unit": "ppb yr⁻¹",
+   "frequency": "annual",
+   "tags": [
+    "greenhouse-gases",
+    "methane",
+    "ch4",
+    "growth-rate"
+   ],
+   "source": "WDCGG",
+   "credits": {
+    "designer": "WMO",
+    "implementer": "UNEP/GRID-Geneva"
+   },
+   "chart_type": "line",
+   "data_url": "https://wmo.unepgrid.s3.unige.ch/rest/climate_indicators/greenhouse_gases.5.zip"
+  },
+  {
+   "slug": "n2o-growth-rate",
+   "title": "Nitrous oxide growth rate",
+   "description": "Annual growth rate of atmospheric nitrous oxide concentration from WDCGG.",
+   "category": [
+    "Greenhouse gases"
+   ],
+   "unit": "ppb yr⁻¹",
+   "frequency": "annual",
+   "tags": [
+    "greenhouse-gases",
+    "nitrous-oxide",
+    "n2o",
+    "growth-rate"
+   ],
+   "source": "WDCGG",
+   "credits": {
+    "designer": "WMO",
+    "implementer": "UNEP/GRID-Geneva"
+   },
+   "chart_type": "line",
+   "data_url": "https://wmo.unepgrid.s3.unige.ch/rest/climate_indicators/greenhouse_gases.6.zip"
+  },
+  {
+   "slug": "sf6",
+   "title": "Sulphur hexafluoride",
+   "description": "Annual atmospheric concentration of sulphur hexafluoride from NOAA.",
+   "category": [
+    "Greenhouse gases"
+   ],
+   "unit": "ppt",
+   "frequency": "annual",
+   "tags": [
+    "greenhouse-gases",
+    "sulphur-hexafluoride",
+    "sf6",
+    "concentration"
+   ],
+   "source": "NOAA",
+   "credits": {
+    "designer": "WMO",
+    "implementer": "UNEP/GRID-Geneva"
+   },
+   "chart_type": "line",
+   "data_url": "https://wmo.unepgrid.s3.unige.ch/rest/climate_indicators/greenhouse_gases.7.zip"
+  },
+  {
+   "slug": "co2-single-site",
+   "title": "Carbon dioxide single-site series",
+   "description": "Annual atmospheric concentration of carbon dioxide from the following two data sets: Kennaook/Cape Grim, Mauna Loa.",
+   "category": [
+    "Greenhouse gases"
+   ],
+   "unit": "ppm",
+   "frequency": "annual",
+   "tags": [
+    "greenhouse-gases",
+    "co2",
+    "single-site",
+    "concentration"
+   ],
+   "source": "Kennaook/Cape Grim, Mauna Loa",
+   "credits": {
+    "designer": "WMO",
+    "implementer": "UNEP/GRID-Geneva"
+   },
+   "chart_type": "multiple-lines",
+   "data_url": "https://wmo.unepgrid.s3.unige.ch/rest/climate_indicators/greenhouse_gases.8.zip"
+  },
+  {
+   "slug": "global-mean-temperature",
+   "title": "Global mean temperature",
+   "description": "Annual global mean temperature anomaly relative to the 1850-1900 average.",
+   "category": [
+    "Global mean temperature"
+   ],
+   "unit": "°C",
+   "frequency": "annual",
+   "tags": [
+    "temperature",
+    "global-temperature",
+    "anomaly"
+   ],
+   "source": "Berkeley Earth Hires, CMA, CMST, DCENT-I, ERA5, GISTEMP, HadCRUT, JRA-3Q, NOAAGlobalTemp",
+   "credits": {
+    "designer": "WMO",
+    "implementer": "UNEP/GRID-Geneva"
+   },
+   "chart_type": "multiple-lines",
+   "data_url": "https://wmo.unepgrid.s3.unige.ch/rest/climate_indicators/global_mean_temperature.1.zip"
+  },
+  {
+   "slug": "land-air-temperature",
+   "title": "Land air temperature",
+   "description": "Annual global mean land air temperature anomaly relative to the 1991-2020 average.",
+   "category": [
+    "Global mean temperature"
+   ],
+   "unit": "°C",
+   "frequency": "annual",
+   "tags": [
+    "temperature",
+    "land-temperature",
+    "anomaly"
+   ],
+   "source": "Berkeley Earth Hires, CMA, CMST, CRUTEM, DCENT-I, ERA5, JRA-3Q, NOAA LSAT",
+   "credits": {
+    "designer": "WMO",
+    "implementer": "UNEP/GRID-Geneva"
+   },
+   "chart_type": "multiple-lines-with-uncertainty",
+   "data_url": "https://wmo.unepgrid.s3.unige.ch/rest/climate_indicators/global_mean_temperature.2.zip"
+  },
+  {
+   "slug": "sea-surface-temperature",
+   "title": "Sea surface temperature",
+   "description": "Annual global mean sea surface temperature anomaly relative to the 1991-2020 average.",
+   "category": [
+    "Global mean temperature",
+    "Ocean Indicators"
+   ],
+   "unit": "°C",
+   "frequency": "annual",
+   "tags": [
+    "ocean",
+    "temperature",
+    "sea-surface-temperature",
+    "anomaly"
+   ],
+   "source": "CMST, DCENT-I, ERA5, ERSST, ESA SST CCI, HadSST, JRA-3Q",
+   "credits": {
+    "designer": "WMO",
+    "implementer": "UNEP/GRID-Geneva"
+   },
+   "chart_type": "multiple-lines-with-uncertainty",
+   "data_url": "https://wmo.unepgrid.s3.unige.ch/rest/climate_indicators/global_mean_temperature.3.zip"
+  },
+  {
+   "slug": "ocean-heat-content-2000m",
+   "title": "Ocean heat content to 2000m",
+   "description": "Annual global ocean heat content anomaly to 2000 metres depth (difference from the 2005-2025 average).",
+   "category": [
+    "Ocean indicators",
+    "Sea indicators"
+   ],
+   "unit": "ZJ",
+   "frequency": "annual",
+   "tags": [
+    "ocean",
+    "ocean-heat-content",
+    "heat-content"
+   ],
+   "source": "Cheng et al., Miniere et al., Copernicus, von Schuckmann et al.",
+   "credits": {
+    "designer": "WMO",
+    "implementer": "UNEP/GRID-Geneva"
+   },
+   "chart_type": "multiple-lines-with-uncertainty",
+   "data_url": "https://wmo.unepgrid.s3.unige.ch/rest/climate_indicators/ocean_heat_content.1.zip"
+  },
+  {
+   "slug": "ocean-surface-ph",
+   "title": "Ocean surface pH",
+   "description": "Annual global ocean surface pH from CMEMS.",
+   "category": [
+    "Ocean indicators"
+   ],
+   "unit": "pH",
+   "frequency": "annual",
+   "tags": [
+    "ocean",
+    "ocean-acidification",
+    "ph"
+   ],
+   "source": "CMEMS",
+   "credits": {
+    "designer": "WMO",
+    "implementer": "UNEP/GRID-Geneva"
+   },
+   "chart_type": "line-with-uncertainty",
+   "data_url": "https://wmo.unepgrid.s3.unige.ch/rest/climate_indicators/ocean_heat_content.2.zip"
+  },
+  {
+   "slug": "marine-heat-waves",
+   "title": "Marine heat waves",
+   "description": "Annual percentage of ocean area affected by marine heatwaves and marine cold spells.",
+   "category": [
+    "Ocean indicators"
+   ],
+   "unit": "%",
+   "frequency": "annual",
+   "tags": [
+    "ocean",
+    "marine-heatwaves",
+    "marine-cold-spells"
+   ],
+   "source": "MHWapp marine extremes",
+   "credits": {
+    "designer": "WMO",
+    "implementer": "UNEP/GRID-Geneva"
+   },
+   "chart_type": "multiple-lines",
+   "data_url": "https://wmo.unepgrid.s3.unige.ch/rest/climate_indicators/ocean_heat_content.4.zip"
+  },
+  {
+   "slug": "annual-mean-sea-level",
+   "title": "Annual mean sea level",
+   "description": "Annual global mean sea level (difference from the 1999-2025 average).",
+   "category": [
+    "Sea indicators"
+   ],
+   "unit": "mm",
+   "frequency": "annual",
+   "tags": [
+    "ocean",
+    "sea-level",
+    "annual"
+   ],
+   "source": "AVISO CNES, CMEMS, Colorado, NASA-SSH",
+   "credits": {
+    "designer": "WMO",
+    "implementer": "UNEP/GRID-Geneva"
+   },
+   "chart_type": "line",
+   "data_url": "https://wmo.unepgrid.s3.unige.ch/rest/climate_indicators/sea_level.1.zip"
+  },
+  {
+   "slug": "sea-level",
+   "title": "Global mean sea level",
+   "description": "Monthly global mean sea level (difference from the 1999-2025 average).",
+   "category": [
+    "Sea indicators"
+   ],
+   "unit": "mm",
+   "frequency": "monthly",
+   "tags": [
+    "ocean",
+    "sea-level"
+   ],
+   "source": "AVISO CNES, CMEMS, Colorado, NASA-SSH",
+   "credits": {
+    "designer": "WMO",
+    "implementer": "UNEP/GRID-Geneva"
+   },
+   "chart_type": "line",
+   "data_url": "https://wmo.unepgrid.s3.unige.ch/rest/climate_indicators/sea_level.2.zip"
+  },
+  {
+   "slug": "arctic-sea-ice",
+   "title": "Arctic sea ice",
+   "description": "Arctic sea ice extent (shown as differences from the 1991-2020 average). Two months are shown - March and September - at the annual maximum and minimum extents respectively.",
+   "category": [
+    "Sea ice extent"
+   ],
+   "unit": "million km²",
+   "frequency": "monthly",
+   "tags": [
+    "cryosphere",
+    "sea-ice",
+    "arctic"
+   ],
+   "source": "JAXA, NSIDC, OSI SAF",
+   "credits": {
+    "designer": "WMO",
+    "implementer": "UNEP/GRID-Geneva"
+   },
+   "chart_type": "line-with-uncertainty",
+   "data_url": "https://wmo.unepgrid.s3.unige.ch/rest/climate_indicators/sea_ice_extent.1.zip"
+  },
+  {
+   "slug": "antarctic-sea-ice",
+   "title": "Antarctic sea ice",
+   "description": "Antarctic sea ice extent (shown as differences from the 1991-2020 average). Two months are shown - September and February - at the annual maximum and minimum extents respectively",
+   "category": [
+    "Sea ice extent"
+   ],
+   "unit": "million km²",
+   "frequency": "monthly",
+   "tags": [
+    "cryosphere",
+    "sea-ice",
+    "antarctic"
+   ],
+   "source": "JAXA, NSIDC, OSI SAF",
+   "credits": {
+    "designer": "WMO",
+    "implementer": "UNEP/GRID-Geneva"
+   },
+   "chart_type": "multiple-lines",
+   "data_url": "https://wmo.unepgrid.s3.unige.ch/rest/climate_indicators/sea_ice_extent.2.zip"
+  },
+  {
+   "slug": "annual-arctic-sea-ice",
+   "title": "Annual Arctic sea ice",
+   "description": "Annual Arctic sea ice extent anomaly relative to the 1991-2020 average.",
+   "category": [
+    "Sea ice extent"
+   ],
+   "unit": "million km²",
+   "frequency": "annual",
+   "tags": [
+    "cryosphere",
+    "sea-ice",
+    "arctic",
+    "annual"
+   ],
+   "source": "JAXA, NSIDC, OSI SAF",
+   "credits": {
+    "designer": "WMO",
+    "implementer": "UNEP/GRID-Geneva"
+   },
+   "chart_type": "multiple-lines",
+   "data_url": "https://wmo.unepgrid.s3.unige.ch/rest/climate_indicators/sea_ice_extent.3.zip"
+  },
+  {
+   "slug": "annual-antarctic-sea-ice",
+   "title": "Annual Antarctic sea ice",
+   "description": "Annual Antarctic sea ice extent anomaly relative to the 1991-2020 average.",
+   "category": [
+    "Sea ice extent"
+   ],
+   "unit": "million km²",
+   "frequency": "annual",
+   "tags": [
+    "cryosphere",
+    "sea-ice",
+    "antarctic",
+    "annual"
+   ],
+   "source": "JAXA, NSIDC, OSI SAF",
+   "credits": {
+    "designer": "WMO",
+    "implementer": "UNEP/GRID-Geneva"
+   },
+   "chart_type": "multiple-lines",
+   "data_url": "https://wmo.unepgrid.s3.unige.ch/rest/climate_indicators/sea_ice_extent.4.zip"
+  },
+  {
+   "slug": "arctic-daily-sea-ice",
+   "title": "Arctic daily sea ice",
+   "description": "Daily Arctic sea ice extent throughout the year from JAXA.",
+   "category": [
+    "Sea ice extent"
+   ],
+   "unit": "million km²",
+   "frequency": "irregular",
+   "tags": [
+    "cryosphere",
+    "sea-ice",
+    "arctic",
+    "daily"
+   ],
+   "source": "JAXA",
+   "credits": {
+    "designer": "WMO",
+    "implementer": "UNEP/GRID-Geneva"
+   },
+   "chart_type": "multiple-lines-annual-cycle",
+   "data_url": "https://wmo.unepgrid.s3.unige.ch/rest/climate_indicators/sea_ice_extent.5.zip"
+  },
+  {
+   "slug": "antarctic-daily-sea-ice",
+   "title": "Antarctic daily sea ice",
+   "description": "Daily Antarctic sea ice extent throughout the year from JAXA.",
+   "category": [
+    "Sea ice extent"
+   ],
+   "unit": "million km²",
+   "frequency": "irregular",
+   "tags": [
+    "cryosphere",
+    "sea-ice",
+    "antarctic",
+    "daily"
+   ],
+   "source": "JAXA",
+   "credits": {
+    "designer": "WMO",
+    "implementer": "UNEP/GRID-Geneva"
+   },
+   "chart_type": "multiple-lines-annual-cycle",
+   "data_url": "https://wmo.unepgrid.s3.unige.ch/rest/climate_indicators/sea_ice_extent.6.zip"
+  },
+  {
+   "slug": "global-cumulative-glacier-mass-change",
+   "title": "Global cumulative glacier mass change",
+   "description": "Change since 1975",
+   "category": [
+    "Glaciers and ice sheets"
+   ],
+   "unit": "Gt",
+   "frequency": "annual",
+   "tags": [
+    "cryosphere",
+    "glaciers",
+    "mass-balance",
+    "wgmsplus"
+   ],
+   "source": "WGMS",
+   "credits": {
+    "designer": "WMO",
+    "implementer": "UNEP/GRID-Geneva"
+   },
+   "chart_type": "glacier-wgmsplus",
+   "data_url": "https://wmo.unepgrid.s3.unige.ch/rest/climate_indicators/glaciers_and_ice_sheets.1.zip"
+  },
+  {
+   "slug": "reference-glacier-mass-balance",
+   "title": "Reference glacier mass balance",
+   "description": "Annual mountain glacier cumulative mass balance (difference from the 1970-1970 average).",
+   "category": [
+    "Glaciers and ice sheets"
+   ],
+   "unit": "m w.e.",
+   "frequency": "annual",
+   "tags": [
+    "cryosphere",
+    "glaciers",
+    "mass-balance"
+   ],
+   "source": "WGMS",
+   "credits": {
+    "designer": "WMO",
+    "implementer": "UNEP/GRID-Geneva"
+   },
+   "chart_type": "line",
+   "data_url": "https://wmo.unepgrid.s3.unige.ch/rest/climate_indicators/glaciers_and_ice_sheets.2.zip"
+  },
+  {
+   "slug": "glacier-mass-balance",
+   "title": "Glacier mass balance",
+   "description": "Annual glacier mass balance.",
+   "category": [
+    "Glaciers and ice sheets"
+   ],
+   "unit": "m w.e.",
+   "frequency": "annual",
+   "tags": [
+    "cryosphere",
+    "glaciers",
+    "mass-balance"
+   ],
+   "source": "GLAMBIE",
+   "credits": {
+    "designer": "WMO",
+    "implementer": "UNEP/GRID-Geneva"
+   },
+   "chart_type": "line-with-uncertainty",
+   "data_url": "https://wmo.unepgrid.s3.unige.ch/rest/climate_indicators/glaciers_and_ice_sheets.3.zip"
+  },
+  {
+   "slug": "greenland-ice-sheet",
+   "title": "Greenland ice sheet",
+   "description": "Monthly Greenland ice sheet cumulative mass balance (difference from the 2005-2005 average).",
+   "category": [
+    "Glaciers and ice sheets"
+   ],
+   "unit": "Gt",
+   "frequency": "monthly",
+   "tags": [
+    "cryosphere",
+    "greenland",
+    "ice-sheet",
+    "mass-balance"
+   ],
+   "source": "NASA GRACE, IMBIE, Mankoff et al.",
+   "credits": {
+    "designer": "WMO",
+    "implementer": "UNEP/GRID-Geneva"
+   },
+   "chart_type": "multiple-lines-with-uncertainty",
+   "data_url": "https://wmo.unepgrid.s3.unige.ch/rest/climate_indicators/glaciers_and_ice_sheets.4.zip"
+  },
+  {
+   "slug": "antarctic-ice-sheet",
+   "title": "Antarctic ice sheet",
+   "description": "Monthly Antarctic ice sheet cumulative mass balance (difference from the 2005-2005 average).",
+   "category": [
+    "Glaciers and ice sheets"
+   ],
+   "unit": "Gt",
+   "frequency": "monthly",
+   "tags": [
+    "cryosphere",
+    "antarctica",
+    "ice-sheet",
+    "mass-balance"
+   ],
+   "source": "NASA GRACE, IMBIE",
+   "credits": {
+    "designer": "WMO",
+    "implementer": "UNEP/GRID-Geneva"
+   },
+   "chart_type": "multiple-lines-with-uncertainty",
+   "data_url": "https://wmo.unepgrid.s3.unige.ch/rest/climate_indicators/glaciers_and_ice_sheets.5.zip"
+  },
+  {
+   "slug": "nino-34",
+   "title": "Niño 3.4",
+   "description": "Monthly Niño 3.4 index anomaly relative to the 1991-2020 average.",
+   "category": [
+    "Short term climate drivers"
+   ],
+   "unit": "°C",
+   "frequency": "monthly",
+   "tags": [
+    "short-term-climate-drivers",
+    "enso",
+    "nino-34"
+   ],
+   "source": "NOAA Niño 3.4",
+   "credits": {
+    "designer": "WMO",
+    "implementer": "UNEP/GRID-Geneva"
+   },
+   "chart_type": "line",
+   "data_url": "https://wmo.unepgrid.s3.unige.ch/rest/climate_indicators/short_term_climate_drivers.1.zip"
+  },
+  {
+   "slug": "nino-34-forecast",
+   "title": "Sea-surface temperature anomalies in key El Niño region forecast to be warmest on record",
+   "description": "Temperature difference from 1993-2009 average",
+   "category": [
+    "Short term climate drivers"
+   ],
+   "unit": "°C",
+   "frequency": "monthly",
+   "tags": [
+    "short-term-climate-drivers",
+    "enso",
+    "nino-34",
+    "forecast"
+   ],
+   "source": "NOAA Niño 3.4, WMO multi-model forecasts",
+   "credits": {
+    "designer": "WMO",
+    "implementer": "UNEP/GRID-Geneva"
+   },
+   "chart_type": "rising-tide-forecast",
+   "data_url": "https://wmo.unepgrid.s3.unige.ch/rest/climate_indicators/short_term_climate_drivers.8.zip"
+  },
+  {
+   "slug": "soi",
+   "title": "Southern Oscillation",
+   "description": "Monthly Southern Oscillation index anomaly (difference from the 1950-2000 average).",
+   "category": [
+    "Short term climate drivers"
+   ],
+   "unit": "°C",
+   "frequency": "monthly",
+   "tags": [
+    "short-term-climate-drivers",
+    "enso",
+    "soi"
+   ],
+   "source": "Bureau of Meteorology, CPC SOI",
+   "credits": {
+    "designer": "WMO",
+    "implementer": "UNEP/GRID-Geneva"
+   },
+   "chart_type": "line",
+   "data_url": "https://wmo.unepgrid.s3.unige.ch/rest/climate_indicators/short_term_climate_drivers.2.zip"
+  },
+  {
+   "slug": "pdo",
+   "title": "Pacific Decadal Oscillation",
+   "description": "Monthly Pacific Decadal Oscillation index anomaly (difference from the 1950-2000 average).",
+   "category": [
+    "Short term climate drivers"
+   ],
+   "unit": "°C",
+   "frequency": "monthly",
+   "tags": [
+    "short-term-climate-drivers",
+    "pdo",
+    "pacific"
+   ],
+   "source": "NOAA CPC",
+   "credits": {
+    "designer": "WMO",
+    "implementer": "UNEP/GRID-Geneva"
+   },
+   "chart_type": "line",
+   "data_url": "https://wmo.unepgrid.s3.unige.ch/rest/climate_indicators/short_term_climate_drivers.3.zip"
+  },
+  {
+   "slug": "iod",
+   "title": "Indian Ocean Dipole",
+   "description": "Monthly Dipole Mode index anomaly for the Indian Ocean Dipole (difference from the 1950-2000 average).",
+   "category": [
+    "Short term climate drivers"
+   ],
+   "unit": "°C",
+   "frequency": "monthly",
+   "tags": [
+    "short-term-climate-drivers",
+    "iod",
+    "indian-ocean"
+   ],
+   "source": "Bureau of Meteorology, NOAA OSMC, JMA, NOAA NCEP",
+   "credits": {
+    "designer": "WMO",
+    "implementer": "UNEP/GRID-Geneva"
+   },
+   "chart_type": "line",
+   "data_url": "https://wmo.unepgrid.s3.unige.ch/rest/climate_indicators/short_term_climate_drivers.4.zip"
+  },
+  {
+   "slug": "nao",
+   "title": "North Atlantic Oscillation",
+   "description": "Monthly North Atlantic Oscillation index (difference from the 1950-2000 average).",
+   "category": [
+    "Short term climate drivers"
+   ],
+   "unit": "-",
+   "frequency": "monthly",
+   "tags": [
+    "short-term-climate-drivers",
+    "nao",
+    "north-atlantic"
+   ],
+   "source": "NOAA CPC",
+   "credits": {
+    "designer": "WMO",
+    "implementer": "UNEP/GRID-Geneva"
+   },
+   "chart_type": "line",
+   "data_url": "https://wmo.unepgrid.s3.unige.ch/rest/climate_indicators/short_term_climate_drivers.5.zip"
+  },
+  {
+   "slug": "ao",
+   "title": "Arctic Oscillation",
+   "description": "Monthly Arctic Oscillation index (difference from the 1950-2000 average).",
+   "category": [
+    "Short term climate drivers"
+   ],
+   "unit": "-",
+   "frequency": "monthly",
+   "tags": [
+    "short-term-climate-drivers",
+    "ao",
+    "arctic"
+   ],
+   "source": "NOAA CPC",
+   "credits": {
+    "designer": "WMO",
+    "implementer": "UNEP/GRID-Geneva"
+   },
+   "chart_type": "line",
+   "data_url": "https://wmo.unepgrid.s3.unige.ch/rest/climate_indicators/short_term_climate_drivers.6.zip"
+  },
+  {
+   "slug": "aao",
+   "title": "Antarctic Oscillation",
+   "description": "Monthly Antarctic Oscillation index (difference from the 1950-2000 average).",
+   "category": [
+    "Short term climate drivers"
+   ],
+   "unit": "-",
+   "frequency": "monthly",
+   "tags": [
+    "short-term-climate-drivers",
+    "aao",
+    "antarctic"
+   ],
+   "source": "NOAA CPC",
+   "credits": {
+    "designer": "WMO",
+    "implementer": "UNEP/GRID-Geneva"
+   },
+   "chart_type": "line",
+   "data_url": "https://wmo.unepgrid.s3.unige.ch/rest/climate_indicators/short_term_climate_drivers.7.zip"
+  },
+  {
+   "slug": "eei",
+   "title": "Earth's energy imbalance",
+   "description": "Annual Earth's energy imbalance from satellite and ocean-heat reconstructions.",
+   "category": [
+    "Energy"
+   ],
+   "unit": "W/m²",
+   "frequency": "annual",
+   "tags": [
+    "earths-energy-imbalance",
+    "energy",
+    "imbalance",
+    "eei"
+   ],
+   "source": "CERES, Copernicus, IAP, Miniere et al.",
+   "credits": {
+    "designer": "WMO",
+    "implementer": "UNEP/GRID-Geneva"
+   },
+   "chart_type": "multiple-lines-with-uncertainty",
+   "data_url": "https://wmo.unepgrid.s3.unige.ch/rest/climate_indicators/dashboard.2.zip"
+  }
+ ]
+}

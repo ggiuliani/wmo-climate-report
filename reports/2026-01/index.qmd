@@ -1,0 +1,376 @@
+---
+title: "State of the Climate"
+subtitle: "Update — January 2026"
+author: "Climate Monitoring Team"
+date: "2026-12-11"
+edition: "2026-01"
+categories: [report, "2026-01"]
+description: "Global climate indicators, structured after the WMO State of the Global Climate report."
+format:
+  html:
+    toc: true
+    toc-depth: 3
+    number-sections: true
+    code-fold: true
+    code-summary: "Code"
+    reference-location: document
+    # Download links shown at the top of the HTML page ("Other formats")
+    format-links:
+      - text: "PDF"
+        href: index.pdf
+        icon: file-pdf
+      - text: "Word"
+        href: index.docx
+        icon: file-word
+  typst:
+    toc: true
+    number-sections: true
+    papersize: a4
+    echo: false
+  docx:
+    toc: true
+    number-sections: true
+    echo: false
+    fig-dpi: 200
+    # Word styles (fonts, colours, headings): edit templates/reference.docx in Word
+    reference-doc: ../../templates/reference.docx
+execute:
+  echo: false
+  warning: false
+---
+
+```{python}
+#| label: setup
+#| tags: [parameters]
+edition = "2026-01"
+```
+
+```{python}
+#| label: load
+import sys, pathlib
+import pandas as pd
+sys.path.insert(0, str(pathlib.Path("../../scripts").resolve()))
+from reportkit import (CFG, manifest, headline_table, show_topic, show_maps,
+                       contributors_md, previous_edition)
+from IPython.display import Markdown, display
+m = manifest(edition)
+```
+
+<!-- ======================================================================
+     HOW TO EDIT THIS REPORT
+     - Write only between "EDITOR: start" and "EDITOR: end".
+     - Code blocks fill themselves from the data; leave them as they are.
+     - Which charts/maps appear in each chapter is set in config/report.yml.
+     - Footnotes: write ^[text of the note] — they become the endnotes.
+     Structure: WMO State of the Global Climate 2025 (WMO-No. 1391).
+     ====================================================================== -->
+
+# Scope {.unnumbered}
+
+<!-- EDITOR: start -->
+This report presents the state of key global climate indicators, the main climate drivers,
+global patterns of temperature and precipitation, and notable high-impact weather and climate
+events for *[period covered, e.g. January–September 2026]*. It is based on the datasets
+compiled by the WMO State of the Climate Hub.
+<!-- EDITOR: end -->
+
+::: {.callout-note appearance="simple"}
+Data snapshot taken on **`{python} m["fetched_at"][:10]`** from the
+[WMO State of the Climate Hub](https://climatedata.wmo.unepgrid.ch) ·
+edition `{python} edition` · `{python} len(m["files"])` data series.
+:::
+
+::: {.content-visible when-format="html"}
+[<i class="bi bi-file-earmark-pdf"></i> Download PDF](index.pdf){.btn .btn-outline-primary .btn-sm}
+[<i class="bi bi-file-earmark-word"></i> Download Word](index.docx){.btn .btn-outline-primary .btn-sm}
+:::
+
+# Summary {.unnumbered}
+
+<!-- EDITOR: start — 4 to 6 key messages, one or two sentences each -->
+- *Earth's energy imbalance …*
+- *Global mean near-surface temperature …*
+- *Ocean heat content and acidification …*
+- *Cryosphere (glaciers, sea ice) …*
+- *High-impact events …*
+<!-- EDITOR: end -->
+
+```{python}
+#| label: tbl-summary
+#| tbl-cap: "Key indicators: latest value, change since the previous period and rank in the record (mean of the available datasets; the latest period may be partial)."
+Markdown(headline_table(edition).to_markdown(index=False))
+```
+
+# Key indicators
+
+<!-- EDITOR: start — optional short introduction to the indicators -->
+<!-- EDITOR: end -->
+
+## Atmospheric carbon dioxide
+
+::: {.callout-important appearance="minimal" icon="false" title="Headline"}
+<!-- EDITOR: start — headline statement -->
+*Concentrations of the three main greenhouse gases reached new record highs in …*
+<!-- EDITOR: end -->
+:::
+
+<!-- EDITOR: start -->
+*Narrative: levels and growth rates of CO₂, CH₄ and N₂O, comparison with pre-industrial levels.*
+<!-- EDITOR: end -->
+
+```{python}
+#| label: charts-co2
+show_topic(edition, "co2")
+```
+
+## Global mean near-surface temperature
+
+::: {.callout-important appearance="minimal" icon="false" title="Headline"}
+<!-- EDITOR: start — headline statement -->
+*The global mean near-surface temperature was … ± … °C above the 1850–1900 average.*
+<!-- EDITOR: end -->
+:::
+
+<!-- EDITOR: start -->
+*Narrative: rank among the warmest years, agreement between datasets, land vs ocean.*
+<!-- EDITOR: end -->
+
+```{python}
+#| label: charts-temperature
+show_topic(edition, "temperature")
+```
+
+## Ocean heat content
+
+::: {.callout-important appearance="minimal" icon="false" title="Headline"}
+<!-- EDITOR: start — headline statement -->
+*Ocean heat content in the upper 2000 m reached a new record …*
+<!-- EDITOR: end -->
+:::
+
+<!-- EDITOR: start -->
+*Narrative: rate of ocean warming, marine heatwaves.*
+<!-- EDITOR: end -->
+
+```{python}
+#| label: charts-ocean-heat
+show_topic(edition, "ocean-heat")
+```
+
+## Global mean sea level
+
+::: {.callout-important appearance="minimal" icon="false" title="Headline"}
+<!-- EDITOR: start — headline statement -->
+*Global mean sea level …*
+<!-- EDITOR: end -->
+:::
+
+<!-- EDITOR: start -->
+*Narrative: rate of rise since the start of the satellite record, acceleration.*
+<!-- EDITOR: end -->
+
+```{python}
+#| label: charts-sea-level
+show_topic(edition, "sea-level")
+```
+
+## Ocean pH
+
+::: {.callout-important appearance="minimal" icon="false" title="Headline"}
+<!-- EDITOR: start — headline statement -->
+*Surface ocean pH continued to decline …*
+<!-- EDITOR: end -->
+:::
+
+<!-- EDITOR: start -->
+*Narrative: ocean acidification and its link with CO₂ uptake.*
+<!-- EDITOR: end -->
+
+```{python}
+#| label: charts-ocean-ph
+show_topic(edition, "ocean-ph")
+```
+
+## Glacier mass balance
+
+::: {.callout-important appearance="minimal" icon="false" title="Headline"}
+<!-- EDITOR: start — headline statement -->
+*Glaciers lost … m water equivalent in the hydrological year …*
+<!-- EDITOR: end -->
+:::
+
+<!-- EDITOR: start -->
+*Narrative: reference glaciers, regional losses, ice sheets of Greenland and Antarctica.*
+<!-- EDITOR: end -->
+
+```{python}
+#| label: charts-glaciers
+show_topic(edition, "glaciers")
+```
+
+## Sea-ice extent
+
+::: {.callout-important appearance="minimal" icon="false" title="Headline"}
+<!-- EDITOR: start — headline statement -->
+*Arctic and Antarctic sea-ice extent …*
+<!-- EDITOR: end -->
+:::
+
+<!-- EDITOR: start -->
+*Narrative: annual maximum/minimum, rank in the satellite record.*
+<!-- EDITOR: end -->
+
+```{python}
+#| label: charts-sea-ice
+show_topic(edition, "sea-ice")
+```
+
+## Earth's energy imbalance
+
+::: {.callout-important appearance="minimal" icon="false" title="Headline"}
+<!-- EDITOR: start — headline statement -->
+*Earth's energy imbalance is at its highest level on record …*
+<!-- EDITOR: end -->
+:::
+
+<!-- EDITOR: start -->
+*Narrative: where the excess energy goes (ocean, land, ice, atmosphere).*
+<!-- EDITOR: end -->
+
+```{python}
+#| label: charts-eei
+show_topic(edition, "eei")
+```
+
+# Climate drivers
+
+<!-- EDITOR: start — how natural variability modulated the year -->
+<!-- EDITOR: end -->
+
+## El Niño-Southern Oscillation
+
+<!-- EDITOR: start -->
+*ENSO state during the period and outlook.*
+<!-- EDITOR: end -->
+
+```{python}
+#| label: charts-enso
+show_topic(edition, "enso")
+```
+
+## Indian Ocean Dipole
+
+<!-- EDITOR: start -->
+*IOD state and its regional influence.*
+<!-- EDITOR: end -->
+
+```{python}
+#| label: charts-iod
+show_topic(edition, "iod")
+```
+
+# Global patterns of temperature and precipitation
+
+<!-- EDITOR: start -->
+*Regions with record or near-record temperatures; areas with above/below normal precipitation.*
+<!-- EDITOR: end -->
+
+::: {.content-visible when-format="html"}
+```{python}
+#| label: maps-patterns-html
+show_maps(edition, "patterns")
+```
+:::
+
+::: {.content-visible unless-format="html"}
+```{python}
+#| label: maps-patterns-static
+show_maps(edition, "patterns", static=True)
+```
+:::
+
+# High-impact weather and climate events
+
+<!-- EDITOR: start — notable events with impacts (heat, floods, drought, tropical cyclones, wildfires) -->
+## Heatwaves and wildfires
+
+*…*
+
+## Heavy precipitation and flooding
+
+*…*
+
+## Drought
+
+*…*
+
+## Tropical cyclones and storms
+
+*…*
+<!-- EDITOR: end -->
+
+::: {.content-visible when-format="html"}
+```{python}
+#| label: maps-events-html
+show_maps(edition, "events")
+```
+:::
+
+::: {.content-visible unless-format="html"}
+```{python}
+#| label: maps-events-static
+show_maps(edition, "events", static=True)
+```
+:::
+
+# Case study {#sec-case-study}
+
+<!-- EDITOR: start — one theme per edition (WMO 2025: "Climate and heat impacts on health") -->
+## *[Case study title]*
+
+*Context, evidence, impacts, response. To add a figure, put the image in this folder and write an image link to it (see README).*
+<!-- EDITOR: end -->
+
+# Datasets and methods {.appendix}
+
+The indicators are taken from the WMO State of the Climate Hub chart service. Values in the
+Summary table are the unweighted mean of the datasets available for each indicator; uncertainty
+ranges shown on the charts are those published with each dataset. The latest period can be
+partial (year to date).
+
+```{python}
+#| label: tbl-datasets
+#| tbl-cap: "Data series used in this edition"
+Markdown(pd.DataFrame([
+    {"series": v["title"], "values": v["rows"],
+     "download": f"[zip]({v['data_url']})", "API": f"[json]({v['api_url']})"}
+    for v in m["files"].values()
+]).to_markdown(index=False))
+```
+
+```{python}
+#| label: edition-notes
+prev = previous_edition(edition)
+if prev:
+    display(Markdown(f"Previous edition: [{prev}](../{prev}/index.html)."))
+if m.get("missing"):
+    display(Markdown("**Series no longer in the catalogue:** " + ", ".join(m["missing"])))
+```
+
+# Contributors {.appendix}
+
+```{python}
+#| label: contributors
+Markdown(contributors_md())
+```
+
+Data © World Meteorological Organization, compiled on the
+[State of the Climate Hub](https://climatedata.wmo.unepgrid.ch) (implementation UNEP/GRID-Geneva);
+cite each original dataset as listed on the Hub's indicator pages. Maps served by
+[MapX](https://app.mapx.org). The designations employed and the presentation of material on the
+maps do not imply the expression of any opinion whatsoever concerning the legal status of any
+country, territory or area, or of its authorities, or concerning the delimitation of its frontiers
+or boundaries.
+
+<!-- Endnotes: write footnotes as ^[text] anywhere in the report. Quarto collects them at
+     the end of the HTML version ("Footnotes") and at the foot of each page in the PDF. -->
