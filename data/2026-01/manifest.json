@@ -1,0 +1,155 @@
+{
+ "edition": "2026-01",
+ "fetched_at": "2026-12-11T10:47:40+00:00",
+ "source": "https://graphs.wmo.unepgrid.ch/api/charts",
+ "files": {
+  "co2": {
+   "title": "Carbon dioxide",
+   "api_url": "https://graphs.wmo.unepgrid.ch/api/charts/co2",
+   "data_url": "https://wmo.unepgrid.s3.unige.ch/rest/climate_indicators/greenhouse_gases.1.zip",
+   "rows": 42,
+   "sha256_json": "3d5b66c769ce64b8e3775e3fe7b447075e277ed7976af99771ce0ecaad533889"
+  },
+  "ch4": {
+   "title": "Methane",
+   "api_url": "https://graphs.wmo.unepgrid.ch/api/charts/ch4",
+   "data_url": "https://wmo.unepgrid.s3.unige.ch/rest/climate_indicators/greenhouse_gases.2.zip",
+   "rows": 42,
+   "sha256_json": "97e5904d989eed37c9346ec9bfe709194d71b2d370bc0376c4d4deaac8cb50d2"
+  },
+  "n2o": {
+   "title": "Nitrous oxide",
+   "api_url": "https://graphs.wmo.unepgrid.ch/api/charts/n2o",
+   "data_url": "https://wmo.unepgrid.s3.unige.ch/rest/climate_indicators/greenhouse_gases.3.zip",
+   "rows": 42,
+   "sha256_json": "7a9fb36bfd439707dc406f2dcb4b934dfbc239897e04fba1aaf70398c3e13297"
+  },
+  "co2-growth-rate": {
+   "title": "Carbon dioxide growth rate",
+   "api_url": "https://graphs.wmo.unepgrid.ch/api/charts/co2-growth-rate",
+   "data_url": "https://wmo.unepgrid.s3.unige.ch/rest/climate_indicators/greenhouse_gases.4.zip",
+   "rows": 41,
+   "sha256_json": "8edfa252fa9b0397c230729751d432ccd7709e90494684e6f0f26016c9b29e02"
+  },
+  "global-mean-temperature": {
+   "title": "Global mean temperature",
+   "api_url": "https://graphs.wmo.unepgrid.ch/api/charts/global-mean-temperature",
+   "data_url": "https://wmo.unepgrid.s3.unige.ch/rest/climate_indicators/global_mean_temperature.1.zip",
+   "rows": 177,
+   "sha256_json": "86850577a8e71af1c6e241bf4d81c118c2b56be4678275f59da7657a6a8984c2"
+  },
+  "land-air-temperature": {
+   "title": "Land air temperature",
+   "api_url": "https://graphs.wmo.unepgrid.ch/api/charts/land-air-temperature",
+   "data_url": "https://wmo.unepgrid.s3.unige.ch/rest/climate_indicators/global_mean_temperature.2.zip",
+   "rows": 177,
+   "sha256_json": "65a5076bdfdb619d5d68934639c7ae5ebabce6e38faaed204c42df879e35acca"
+  },
+  "sea-surface-temperature": {
+   "title": "Sea surface temperature",
+   "api_url": "https://graphs.wmo.unepgrid.ch/api/charts/sea-surface-temperature",
+   "data_url": "https://wmo.unepgrid.s3.unige.ch/rest/climate_indicators/global_mean_temperature.3.zip",
+   "rows": 177,
+   "sha256_json": "1eb519084e6181caf1eeb9364a6fd8fa57fd7c568f3a6cea52e920af0e67f927"
+  },
+  "ocean-heat-content-2000m": {
+   "title": "Ocean heat content to 2000m",
+   "api_url": "https://graphs.wmo.unepgrid.ch/api/charts/ocean-heat-content-2000m",
+   "data_url": "https://wmo.unepgrid.s3.unige.ch/rest/climate_indicators/ocean_heat_content.1.zip",
+   "rows": 67,
+   "sha256_json": "08c503b70fcc58c969cc17516bfdc94667eb06b99b0ff5ffa6b7a05964a27470"
+  },
+  "marine-heat-waves": {
+   "title": "Marine heat waves",
+   "api_url": "https://graphs.wmo.unepgrid.ch/api/charts/marine-heat-waves",
+   "data_url": "https://wmo.unepgrid.s3.unige.ch/rest/climate_indicators/ocean_heat_content.4.zip",
+   "rows": 44,
+   "sha256_json": "15d18509b50d15ec4839199d57251a252674ced20fbbab89467376b22d2bd448"
+  },
+  "annual-mean-sea-level": {
+   "title": "Annual mean sea level",
+   "api_url": "https://graphs.wmo.unepgrid.ch/api/charts/annual-mean-sea-level",
+   "data_url": "https://wmo.unepgrid.s3.unige.ch/rest/climate_indicators/sea_level.1.zip",
+   "rows": 34,
+   "sha256_json": "28a4ae1afab3b229355288250eaa2c03718b36458a77bc7878960dcfbce092de"
+  },
+  "ocean-surface-ph": {
+   "title": "Ocean surface pH",
+   "api_url": "https://graphs.wmo.unepgrid.ch/api/charts/ocean-surface-ph",
+   "data_url": "https://wmo.unepgrid.s3.unige.ch/rest/climate_indicators/ocean_heat_content.2.zip",
+   "rows": 41,
+   "sha256_json": "07cd920747c2b5537f547ea7b9163417fe7e29fb1a2c924ee759ac46b8c47e95"
+  },
+  "global-cumulative-glacier-mass-change": {
+   "title": "Global cumulative glacier mass change",
+   "api_url": "https://graphs.wmo.unepgrid.ch/api/charts/global-cumulative-glacier-mass-change",
+   "data_url": "https://wmo.unepgrid.s3.unige.ch/rest/climate_indicators/glaciers_and_ice_sheets.1.zip",
+   "rows": 50,
+   "sha256_json": "7dd131551302d82b00d0a6de9b20288382360f2f249e7c93415980caf937b3df"
+  },
+  "reference-glacier-mass-balance": {
+   "title": "Reference glacier mass balance",
+   "api_url": "https://graphs.wmo.unepgrid.ch/api/charts/reference-glacier-mass-balance",
+   "data_url": "https://wmo.unepgrid.s3.unige.ch/rest/climate_indicators/glaciers_and_ice_sheets.2.zip",
+   "rows": 76,
+   "sha256_json": "f13248c0d449d136a92a08adf1f03027f0772fd34f28d32db894dff449a2d1f4"
+  },
+  "greenland-ice-sheet": {
+   "title": "Greenland ice sheet",
+   "api_url": "https://graphs.wmo.unepgrid.ch/api/charts/greenland-ice-sheet",
+   "data_url": "https://wmo.unepgrid.s3.unige.ch/rest/climate_indicators/glaciers_and_ice_sheets.4.zip",
+   "rows": 491,
+   "sha256_json": "ba271dcc2cb885cd2bf7d22f49f6099514cbe695a204fae3019d4ebe815714a3"
+  },
+  "antarctic-ice-sheet": {
+   "title": "Antarctic ice sheet",
+   "api_url": "https://graphs.wmo.unepgrid.ch/api/charts/antarctic-ice-sheet",
+   "data_url": "https://wmo.unepgrid.s3.unige.ch/rest/climate_indicators/glaciers_and_ice_sheets.5.zip",
+   "rows": 415,
+   "sha256_json": "e4b43ce9b2bc86762d3ee3c22ca3d05d6caad1ec126e6af95d520b2d328acf0a"
+  },
+  "annual-arctic-sea-ice": {
+   "title": "Annual Arctic sea ice",
+   "api_url": "https://graphs.wmo.unepgrid.ch/api/charts/annual-arctic-sea-ice",
+   "data_url": "https://wmo.unepgrid.s3.unige.ch/rest/climate_indicators/sea_ice_extent.3.zip",
+   "rows": 49,
+   "sha256_json": "43f1eba755572aa70cd0508e2cb9da894d7ac41f7c1453741724c47f30c19464"
+  },
+  "annual-antarctic-sea-ice": {
+   "title": "Annual Antarctic sea ice",
+   "api_url": "https://graphs.wmo.unepgrid.ch/api/charts/annual-antarctic-sea-ice",
+   "data_url": "https://wmo.unepgrid.s3.unige.ch/rest/climate_indicators/sea_ice_extent.4.zip",
+   "rows": 49,
+   "sha256_json": "0b5faa43b9c78279ea6efb5965d29a388fdd023b44c9654bf2af6458fd75609c"
+  },
+  "eei": {
+   "title": "Earth's energy imbalance",
+   "api_url": "https://graphs.wmo.unepgrid.ch/api/charts/eei",
+   "data_url": "https://wmo.unepgrid.s3.unige.ch/rest/climate_indicators/dashboard.2.zip",
+   "rows": 53,
+   "sha256_json": "ce5bac0b44a084aeb81e57e2bb718e77c73d6e2e65a6bde18ad3f3ce42ba5bd5"
+  },
+  "nino-34": {
+   "title": "Niño 3.4",
+   "api_url": "https://graphs.wmo.unepgrid.ch/api/charts/nino-34",
+   "data_url": "https://wmo.unepgrid.s3.unige.ch/rest/climate_indicators/short_term_climate_drivers.1.zip",
+   "rows": 537,
+   "sha256_json": "f084cfbf6d5e9e030c34d085016b80f9d180d16b0471518f307d15ca1de8f702"
+  },
+  "soi": {
+   "title": "Southern Oscillation",
+   "api_url": "https://graphs.wmo.unepgrid.ch/api/charts/soi",
+   "data_url": "https://wmo.unepgrid.s3.unige.ch/rest/climate_indicators/short_term_climate_drivers.2.zip",
+   "rows": 921,
+   "sha256_json": "13fe0ba1a37717535f1ab7f827907a1c7b5dacd1f3015eaceb1e73f52a7a9b12"
+  },
+  "iod": {
+   "title": "Indian Ocean Dipole",
+   "api_url": "https://graphs.wmo.unepgrid.ch/api/charts/iod",
+   "data_url": "https://wmo.unepgrid.s3.unige.ch/rest/climate_indicators/short_term_climate_drivers.4.zip",
+   "rows": 562,
+   "sha256_json": "a4b539600def0c5a890d523e6d8935902ed14646d3da54b8d558463d4eb4e4e3"
+  }
+ },
+ "missing": []
+}
