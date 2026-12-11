@@ -1,0 +1,88 @@
+# Build the website (HTML + PDF + Word) and publish it to the gh-pages branch,
+# like LivingEarthLab/le_handbook. On pull requests the site is only rendered
+# (preview downloadable from the run's artifacts), nothing is published.
+#
+# One-time setup: Settings → Pages → Source "Deploy from a branch",
+# Branch "gh-pages" / "(root)". Site: https://ggiuliani.github.io/wmo-climate-report/
+
+on:
+  workflow_dispatch:
+  push:
+    branches: main
+  pull_request:
+
+name: Quarto Publish
+
+concurrency:
+  group: quarto-publish-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build-deploy:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write          # push gh-pages, commit _freeze, create releases
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install Python dependencies
+        run: pip install -r requirements.txt
+
+      - name: Set up Quarto
+        uses: quarto-dev/quarto-actions/setup@v2
+        # PDF is produced with Typst (bundled with Quarto): no TinyTeX needed
+
+      - name: Render site (HTML, PDF, Word)
+        run: quarto render
+
+      # ---------------------------------------------------------------- PR only
+      - name: Upload preview (pull requests)
+        if: github.event_name == 'pull_request'
+        uses: actions/upload-artifact@v4
+        with:
+          name: site-preview
+          path: _site
+          retention-days: 14
+
+      # -------------------------------------------------------------- main only
+      - name: Keep frozen results of executed editions
+        if: github.event_name != 'pull_request'
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add _freeze 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "Update _freeze [skip ci]" && git push)
+
+      - name: Publish to gh-pages
+        if: github.event_name != 'pull_request'
+        uses: quarto-dev/quarto-actions/publish@v2
+        with:
+          target: gh-pages
+          render: false        # already rendered above
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Archive latest edition as a GitHub release
+        if: github.event_name != 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          ED=$(ls -1 reports | sort | tail -n1)
+          [ -z "$ED" ] && { echo "No edition yet"; exit 0; }
+          if gh release view "edition-$ED" >/dev/null 2>&1; then
+            echo "Release edition-$ED already exists (archived editions are immutable)"; exit 0
+          fi
+          (cd data && zip -qr "../data-$ED.zip" "$ED")
+          ASSETS="data-$ED.zip"
+          [ -f "_site/reports/$ED/index.pdf" ]  && cp "_site/reports/$ED/index.pdf"  "report-$ED.pdf"  && ASSETS="$ASSETS report-$ED.pdf"
+          [ -f "_site/reports/$ED/index.docx" ] && cp "_site/reports/$ED/index.docx" "report-$ED.docx" && ASSETS="$ASSETS report-$ED.docx"
+          gh release create "edition-$ED" $ASSETS \
+            --title "Climate indicator report — $ED" \
+            --notes "Published report for $ED (https://ggiuliani.github.io/wmo-climate-report/reports/$ED/). Includes the PDF, the Word version and the exact data snapshot used."
