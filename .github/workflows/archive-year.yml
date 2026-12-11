@@ -1,0 +1,77 @@
+# "Create yearly archive" button:
+#   GitHub → Actions → "Create yearly archive" → Run workflow → enter the year.
+# Renders every edition of that year (HTML, PDF, Word), packages them with their
+# data snapshots into climate-reports-<YEAR>.zip and publishes it as the release
+# "archive-<YEAR>". If Zenodo's GitHub integration is switched on for this
+# repository, the release is also deposited on Zenodo with a DOI.
+name: Create yearly archive
+
+on:
+  workflow_dispatch:
+    inputs:
+      year:
+        description: "Year of the editions to archive (e.g. 2026)"
+        required: true
+      replace:
+        description: "Replace an existing archive for this year"
+        type: boolean
+        default: false
+  schedule:
+    - cron: "41 7 15 1 *"        # every 15 January: archive the previous year
+
+permissions:
+  contents: write
+
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Year to archive
+        id: y
+        run: |
+          Y="${{ inputs.year }}"
+          [ -z "$Y" ] && Y=$(( $(date +%Y) - 1 ))     # scheduled run: previous year
+          echo "year=$Y" >> "$GITHUB_OUTPUT"
+          ls -d reports/$Y* >/dev/null 2>&1 || { echo "::error::No edition for $Y in reports/"; exit 1; }
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+
+      - uses: quarto-dev/quarto-actions/setup@v2
+
+      - name: Render the year's editions (HTML, PDF, Word)
+        run: |
+          for f in reports/${{ steps.y.outputs.year }}*/index.qmd; do
+            quarto render "$f"
+          done
+
+      - name: Build archive
+        run: python scripts/build_archive.py --year ${{ steps.y.outputs.year }}
+
+      - name: Publish as release archive-${{ steps.y.outputs.year }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          Y: ${{ steps.y.outputs.year }}
+        run: |
+          TAG="archive-$Y"
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            if [ "${{ inputs.replace }}" = "true" ]; then
+              gh release upload "$TAG" "climate-reports-$Y.zip" --clobber
+              echo "Archive $TAG replaced"; exit 0
+            fi
+            echo "::error::Release $TAG already exists. Run again with 'replace' ticked to overwrite it."
+            exit 1
+          fi
+          gh release create "$TAG" "climate-reports-$Y.zip" \
+            --title "Climate reports — archive $Y" \
+            --notes "All editions of $Y (PDF, Word, HTML) with their data snapshots, manifest and SHA-256 checksums."
+
+      - name: Summary
+        run: |
+          echo "### Archive ${{ steps.y.outputs.year }} created" >> "$GITHUB_STEP_SUMMARY"
+          echo "Download: ${{ github.server_url }}/${{ github.repository }}/releases/tag/archive-${{ steps.y.outputs.year }}" >> "$GITHUB_STEP_SUMMARY"

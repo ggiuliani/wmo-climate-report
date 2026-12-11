@@ -1,0 +1,12 @@
+{
+  "hash": "104b8255342f335072a31d1769133e66",
+  "result": {
+    "engine": "jupyter",
+    "markdown": "---\ntitle: \"Report archive\"\nlisting:\n  contents: reports/*/index.qmd\n  sort: \"date desc\"\n  type: table\n  fields: [date, title, subtitle, categories]\n  categories: true\n  filter-ui: true\n  sort-ui: true\npage-layout: full\ntitle-block-banner: true\nexecute:\n  echo: false\n---\n\nEvery edition is generated automatically from the\n[WMO State of the Climate Hub](https://climatedata.wmo.unepgrid.ch) data services,\nreviewed by the team, and kept here unchanged. Each report can be downloaded as **PDF** or\n**Word** from its page.\n\n## Yearly archives\n\n\n\n[<i class=\"bi bi-archive\"></i> Create a yearly archive](https://github.com/ggiuliani/wmo-climate-report/actions/workflows/archive-year.yml){.btn .btn-primary .btn-sm}\n\n\n::: {.callout-tip collapse=\"true\"}\n## How the \"Create a yearly archive\" button works\nIt opens the *Create yearly archive* workflow on GitHub (maintainers only). Click\n**Run workflow**, enter the year and confirm: all editions of that year are rendered in HTML,\nPDF and Word and packaged, with their data snapshots and checksums, into\n`climate-reports-<year>.zip`, published as the release `archive-<year>`. The download button\nabove works once the archive exists. An archive of the previous year is also created\nautomatically every 15 January.\n:::\n\n",
+    "supporting": [
+      "index_files"
+    ],
+    "filters": [],
+    "includes": {}
+  }
+}
