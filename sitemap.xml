@@ -1,11 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://ggiuliani.github.io/wmo-climate-report/about.html</loc>
-    <lastmod>2026-12-11T09:30:04.774Z</lastmod>
+    <loc>https://ggiuliani.github.io/wmo-climate-report/reports/2026-01/index.html</loc>
+    <lastmod>2026-12-11T13:50:59.725Z</lastmod>
   </url>
   <url>
     <loc>https://ggiuliani.github.io/wmo-climate-report/index.html</loc>
-    <lastmod>2026-12-11T09:30:04.774Z</lastmod>
+    <lastmod>2026-12-11T13:50:59.723Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ggiuliani.github.io/wmo-climate-report/about.html</loc>
+    <lastmod>2026-12-11T13:50:59.710Z</lastmod>
   </url>
 </urlset>

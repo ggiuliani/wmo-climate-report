@@ -1,5 +1,131 @@
 [
   {
+    "objectID": "reports/2026-01/index.html",
+    "href": "reports/2026-01/index.html",
+    "title": "State of the Climate",
+    "section": "",
+    "text": "This report presents the state of key global climate indicators, the main climate drivers, global patterns of temperature and precipitation, and notable high-impact weather and climate events for [period covered, e.g. January–September 2026]. It is based on the datasets compiled by the WMO State of the Climate Hub. \n\n\n\n\n\n\nData snapshot taken on 2026-12-11 from the WMO State of the Climate Hub · edition 2026-01 · 21 data series.\n\n\n\n Download PDF  Download Word"
+  },
+  {
+    "objectID": "reports/2026-01/index.html#atmospheric-carbon-dioxide",
+    "href": "reports/2026-01/index.html#atmospheric-carbon-dioxide",
+    "title": "State of the Climate",
+    "section": "1.1 Atmospheric carbon dioxide",
+    "text": "1.1 Atmospheric carbon dioxide\n\n\n\n\n\n\nImportantHeadline\n\n\n\n\nConcentrations of the three main greenhouse gases reached new record highs in … \n\n\n\nNarrative: levels and growth rates of CO₂, CH₄ and N₂O, comparison with pre-industrial levels. \n\n\nCarbon dioxide\n\n\n\n\n\n\n\n\n\nLatest (2025): 426.80 ppm · change +2.80 · rank 1 of 42 · interactive chart · download data\n\n\nMethane\n\n\n\n\n\n\n\n\n\nLatest (2025): 1,948.00 ppb · change +6.00 · rank 1 of 42 · interactive chart · download data\n\n\nNitrous oxide\n\n\n\n\n\n\n\n\n\nLatest (2025): 339.10 ppb · change +1.10 · rank 1 of 42 · interactive chart · download data\n\n\nCarbon dioxide growth rate\n\n\n\n\n\n\n\n\n\nLatest (2025): 2.80 ppm yr⁻¹ · change -0.80 · rank 3 of 41 · interactive chart · download data"
+  },
+  {
+    "objectID": "reports/2026-01/index.html#global-mean-near-surface-temperature",
+    "href": "reports/2026-01/index.html#global-mean-near-surface-temperature",
+    "title": "State of the Climate",
+    "section": "1.2 Global mean near-surface temperature",
+    "text": "1.2 Global mean near-surface temperature\n\n\n\n\n\n\nImportantHeadline\n\n\n\n\nThe global mean near-surface temperature was … ± … °C above the 1850–1900 average. \n\n\n\nNarrative: rank among the warmest years, agreement between datasets, land vs ocean. \n\n\nGlobal mean temperature\n\n\n\n\n\n\n\n\n\nLatest (2026): 1.47 °C · change +0.04 · rank 2 of 177 · interactive chart · download data\n\n\nLand air temperature\n\n\n\n\n\n\n\n\n\nLatest (2026): 0.74 °C · change -0.06 · rank 4 of 177 · interactive chart · download data\n\n\nSea surface temperature\n\n\n\n\n\n\n\n\n\nLatest (2026): 0.52 °C · change +0.13 · rank 2 of 177 · interactive chart · download data"
+  },
+  {
+    "objectID": "reports/2026-01/index.html#ocean-heat-content",
+    "href": "reports/2026-01/index.html#ocean-heat-content",
+    "title": "State of the Climate",
+    "section": "1.3 Ocean heat content",
+    "text": "1.3 Ocean heat content\n\n\n\n\n\n\nImportantHeadline\n\n\n\n\nOcean heat content in the upper 2000 m reached a new record … \n\n\n\nNarrative: rate of ocean warming, marine heatwaves. \n\n\nOcean heat content to 2000m\n\n\n\n\n\n\n\n\n\nLatest (2026): 147.78 ZJ · change +19.64 · rank 1 of 67 · interactive chart · download data\n\n\nMarine heat waves\n\n\n\n\n\n\n\n\n\nLatest (2025): 54.16 % · change -1.52 · rank 44 of 44 · interactive chart · download data"
+  },
+  {
+    "objectID": "reports/2026-01/index.html#global-mean-sea-level",
+    "href": "reports/2026-01/index.html#global-mean-sea-level",
+    "title": "State of the Climate",
+    "section": "1.4 Global mean sea level",
+    "text": "1.4 Global mean sea level\n\n\n\n\n\n\nImportantHeadline\n\n\n\n\nGlobal mean sea level … \n\n\n\nNarrative: rate of rise since the start of the satellite record, acceleration. \n\n\nAnnual mean sea level\n\n\n\n\n\n\n\n\n\nLatest (2026): 51.82 mm · change +3.74 · rank 1 of 34 · interactive chart · download data"
+  },
+  {
+    "objectID": "reports/2026-01/index.html#ocean-ph",
+    "href": "reports/2026-01/index.html#ocean-ph",
+    "title": "State of the Climate",
+    "section": "1.5 Ocean pH",
+    "text": "1.5 Ocean pH\n\n\n\n\n\n\nImportantHeadline\n\n\n\n\nSurface ocean pH continued to decline … \n\n\n\nNarrative: ocean acidification and its link with CO₂ uptake. \n\n\nOcean surface pH\n\n\n\n\n\n\n\n\n\nLatest (2025): 8.04 pH · change -0.00 · rank 41 of 41 · interactive chart · download data"
+  },
+  {
+    "objectID": "reports/2026-01/index.html#glacier-mass-balance",
+    "href": "reports/2026-01/index.html#glacier-mass-balance",
+    "title": "State of the Climate",
+    "section": "1.6 Glacier mass balance",
+    "text": "1.6 Glacier mass balance\n\n\n\n\n\n\nImportantHeadline\n\n\n\n\nGlaciers lost … m water equivalent in the hydrological year … \n\n\n\nNarrative: reference glaciers, regional losses, ice sheets of Greenland and Antarctica. \n\n\nGlobal cumulative glacier mass change\n\n\n\n\n\n\n\n\n\nLatest (2025): -9,583.13 Gt · change -408.10 · rank 50 of 50 · interactive chart · download data\n\n\nReference glacier mass balance\n\n\n\n\n\n\n\n\n\nLatest (2025): -28.11 m w.e. · change -1.09 · rank 76 of 76 · interactive chart · download data\n\n\nGreenland ice sheet\n\n\n\n\n\n\n\n\n\nLatest (2026-11-01): -4,575.16 Gt · change +2.16 · rank 469 of 491 · interactive chart · download data\n\n\nAntarctic ice sheet\n\n\n\n\n\n\n\n\n\nLatest (2026-07-01): -2,516.06 Gt · change -16.77 · rank 409 of 415 · interactive chart · download data"
+  },
+  {
+    "objectID": "reports/2026-01/index.html#sea-ice-extent",
+    "href": "reports/2026-01/index.html#sea-ice-extent",
+    "title": "State of the Climate",
+    "section": "1.7 Sea-ice extent",
+    "text": "1.7 Sea-ice extent\n\n\n\n\n\n\nImportantHeadline\n\n\n\n\nArctic and Antarctic sea-ice extent … \n\n\n\nNarrative: annual maximum/minimum, rank in the satellite record. \n\n\nAnnual Arctic sea ice\n\n\n\n\n\n\n\n\n\nLatest (2026): -0.79 million km² · change +0.11 · rank 45 of 49 · interactive chart · download data\n\n\nAnnual Antarctic sea ice\n\n\n\n\n\n\n\n\n\nLatest (2026): -0.85 million km² · change +0.17 · rank 44 of 49 · interactive chart · download data"
+  },
+  {
+    "objectID": "reports/2026-01/index.html#earths-energy-imbalance",
+    "href": "reports/2026-01/index.html#earths-energy-imbalance",
+    "title": "State of the Climate",
+    "section": "1.8 Earth’s energy imbalance",
+    "text": "1.8 Earth’s energy imbalance\n\n\n\n\n\n\nImportantHeadline\n\n\n\n\nEarth’s energy imbalance is at its highest level on record … \n\n\n\nNarrative: where the excess energy goes (ocean, land, ice, atmosphere). \n\n\nEarth’s energy imbalance\n\n\n\n\n\n\n\n\n\nLatest (2026): 0.83 W/m² · change +0.08 · rank 1 of 53 · interactive chart · download data"
+  },
+  {
+    "objectID": "reports/2026-01/index.html#el-niño-southern-oscillation",
+    "href": "reports/2026-01/index.html#el-niño-southern-oscillation",
+    "title": "State of the Climate",
+    "section": "2.1 El Niño-Southern Oscillation",
+    "text": "2.1 El Niño-Southern Oscillation\n\nENSO state during the period and outlook. \n\n\nNiño 3.4\n\n\n\n\n\n\n\n\n\nLatest (2026-09-01): 2.84 °C · change +0.32 · rank 1 of 537 · interactive chart · download data\n\n\nSouthern Oscillation\n\n\n\n\n\n\n\n\n\nLatest (2026-09-01): -2.14 °C · change -0.68 · rank 885 of 921 · interactive chart · download data"
+  },
+  {
+    "objectID": "reports/2026-01/index.html#indian-ocean-dipole",
+    "href": "reports/2026-01/index.html#indian-ocean-dipole",
+    "title": "State of the Climate",
+    "section": "2.2 Indian Ocean Dipole",
+    "text": "2.2 Indian Ocean Dipole\n\nIOD state and its regional influence. \n\n\nIndian Ocean Dipole\n\n\n\n\n\n\n\n\n\nLatest (2026-10-01): 0.76 °C · change +0.02 · rank 21 of 562 · interactive chart · download data"
+  },
+  {
+    "objectID": "reports/2026-01/index.html#heatwaves-and-wildfires",
+    "href": "reports/2026-01/index.html#heatwaves-and-wildfires",
+    "title": "State of the Climate",
+    "section": "4.1 Heatwaves and wildfires",
+    "text": "4.1 Heatwaves and wildfires\n…"
+  },
+  {
+    "objectID": "reports/2026-01/index.html#heavy-precipitation-and-flooding",
+    "href": "reports/2026-01/index.html#heavy-precipitation-and-flooding",
+    "title": "State of the Climate",
+    "section": "4.2 Heavy precipitation and flooding",
+    "text": "4.2 Heavy precipitation and flooding\n…"
+  },
+  {
+    "objectID": "reports/2026-01/index.html#drought",
+    "href": "reports/2026-01/index.html#drought",
+    "title": "State of the Climate",
+    "section": "4.3 Drought",
+    "text": "4.3 Drought\n…"
+  },
+  {
+    "objectID": "reports/2026-01/index.html#tropical-cyclones-and-storms",
+    "href": "reports/2026-01/index.html#tropical-cyclones-and-storms",
+    "title": "State of the Climate",
+    "section": "4.4 Tropical cyclones and storms",
+    "text": "4.4 Tropical cyclones and storms\n… \n\n\nExtreme events (2026)\n\n\n\n\n\nExtreme events - regions (2026)"
+  },
+  {
+    "objectID": "reports/2026-01/index.html#case-study-title",
+    "href": "reports/2026-01/index.html#case-study-title",
+    "title": "State of the Climate",
+    "section": "5.1 [Case study title]",
+    "text": "5.1 [Case study title]\nContext, evidence, impacts, response. To add a figure, put the image in this folder and write an image link to it (see README)."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Report archive",
+    "section": "",
+    "text": "Every edition is generated automatically from the WMO State of the Climate Hub data services, reviewed by the team, and kept here unchanged. Each report can be downloaded as PDF or Word from its page."
+  },
+  {
+    "objectID": "index.html#yearly-archives",
+    "href": "index.html#yearly-archives",
+    "title": "Report archive",
+    "section": "Yearly archives",
+    "text": "Yearly archives\n Create a yearly archive\n\n\n\n\n\n\nTipHow the “Create a yearly archive” button works\n\n\n\n\n\nIt opens the Create yearly archive workflow on GitHub (maintainers only). Click Run workflow, enter the year and confirm: all editions of that year are rendered in HTML, PDF and Word and packaged, with their data snapshots and checksums, into climate-reports-&lt;year&gt;.zip, published as the release archive-&lt;year&gt;. The download button above works once the archive exists. An archive of the previous year is also created automatically every 15 January."
+  },
+  {
     "objectID": "about.html",
     "href": "about.html",
     "title": "About these reports",
@@ -19,19 +145,5 @@
     "title": "About these reports",
     "section": "Sources",
     "text": "Sources\nIndicators: WMO State of the Climate Hub (climatedata.wmo.unepgrid.ch), implemented by UNEP/GRID-Geneva. Maps: MapX project MX-HLV-NCE-TIW-OFT-AC0. Original datasets and their citations are listed on each indicator page of the Hub."
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Report archive",
-    "section": "",
-    "text": "Every edition is generated automatically from the WMO State of the Climate Hub data services, reviewed by the team, and kept here unchanged. Each report can be downloaded as PDF or Word from its page."
-  },
-  {
-    "objectID": "index.html#yearly-archives",
-    "href": "index.html#yearly-archives",
-    "title": "Report archive",
-    "section": "Yearly archives",
-    "text": "Yearly archives\n Create a yearly archive\n\n\n\n\n\n\nTipHow the “Create a yearly archive” button works\n\n\n\n\n\nIt opens the Create yearly archive workflow on GitHub (maintainers only). Click Run workflow, enter the year and confirm: all editions of that year are rendered in HTML, PDF and Word and packaged, with their data snapshots and checksums, into climate-reports-&lt;year&gt;.zip, published as the release archive-&lt;year&gt;. The download button above works once the archive exists. An archive of the previous year is also created automatically every 15 January."
   }
 ]
