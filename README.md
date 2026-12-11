@@ -25,7 +25,7 @@ scripts/reportkit.py           ← chart / table / map helpers used by the templ
 scripts/build_archive.py       ← packages all editions of a year into one zip
 templates/reference.docx       ← Word styles (fonts, colours, headings) for the .docx export
 index.qmd                      ← archive page listing all editions
-.github/workflows/             ← draft-edition.yml (monthly), publish.yml, archive-year.yml
+.github/workflows/             ← quarto-publish.yml, draft-edition.yml (monthly), archive-year.yml
 ```
 
 ## Report structure (template)
@@ -56,7 +56,7 @@ maps under `maps: patterns / events`. Editions can be monthly (`2026-12`) or ann
 2. **Authors** fill in the blocks marked `EDITOR` (on github.com or in a browser editor).
    Every push renders a preview, downloadable from the PR checks.
 3. **Reviewer** approves → merge.
-4. *Build & publish* renders HTML + PDF, deploys the site to **GitHub Pages**, and creates the
+4. *Quarto Publish* renders HTML, PDF and Word, pushes the site to the **gh-pages** branch, and creates the
    release **`edition-<YYYY-MM>`** with the PDF and a zip of the data snapshot.
 
 Archiving guarantees: data snapshots and `_freeze/` are committed (past editions are never
@@ -102,11 +102,22 @@ repository: each release (edition or yearly archive) is then deposited on Zenodo
 
 ## Setup (once)
 
-1. Create a GitHub repository and push these files.
-2. Replace `YOUR-ORG/YOUR-REPO` in `_quarto.yml` and `index.qmd`.
-3. *Settings → Pages → Source*: **GitHub Actions**.
-4. *Settings → Actions → General*: allow GitHub Actions to create pull requests.
-5. *Actions → Draft new edition → Run workflow* to create the first edition.
+Publishing follows the same approach as
+[LivingEarthLab/le_handbook](https://github.com/LivingEarthLab/le_handbook): the
+*Quarto Publish* workflow renders the site and pushes it to the `gh-pages` branch.
+
+1. *Settings → Pages → Build and deployment*: Source **Deploy from a branch**,
+   branch **gh-pages**, folder **/ (root)**.
+2. *Settings → Actions → General → Workflow permissions*: **Read and write permissions**, and
+   tick **Allow GitHub Actions to create and approve pull requests** (for monthly drafts).
+3. *Actions → Draft new edition → Run workflow* to create the first edition; merge its pull
+   request and the site is published at <https://ggiuliani.github.io/wmo-climate-report/>.
+
+Workflows: `quarto-publish.yml` (every push to `main`; render-only preview on pull requests),
+`draft-edition.yml` (monthly), `archive-year.yml` (yearly archive button).
+
+Pull requests opened by the *Draft new edition* bot do not start other workflows (a GitHub
+rule); the preview runs as soon as an author pushes an edit to the pull request.
 
 ## Local use
 

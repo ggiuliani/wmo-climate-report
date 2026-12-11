@@ -13,8 +13,8 @@ execute:
 
 website:
   title: "Climate Indicator Reports"
-  site-url: "https://YOUR-ORG.github.io/YOUR-REPO"
-  repo-url: "https://github.com/YOUR-ORG/YOUR-REPO"
+  site-url: "https://ggiuliani.github.io/wmo-climate-report/"
+  repo-url: "https://github.com/ggiuliani/wmo-climate-report"
   repo-actions: [edit, source, issue]   # "Edit this page" link → GitHub editor
   page-navigation: true
   search: true
@@ -26,7 +26,7 @@ website:
         text: About
     right:
       - icon: github
-        href: "https://github.com/YOUR-ORG/YOUR-REPO"
+        href: "https://github.com/ggiuliani/wmo-climate-report"
 
 format:
   html:
